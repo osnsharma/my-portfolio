@@ -12,7 +12,10 @@ const skillGroups = [
       'Agentic AI',
       'Multi-Agent Systems',
       'Prompt Engineering',
+      'Tool Calling',
+      'Contextual Memory',
       'LangGraph',
+      'LangChain',
       'LlamaIndex',
       'Hugging Face Transformers',
       'Embeddings',
@@ -32,6 +35,7 @@ const skillGroups = [
       'Deep Learning',
       'Model Fine-Tuning',
       'Model Evaluation',
+      'BERT Intent Classification',
       'TensorFlow',
       'CNN',
       'ColBERT',
@@ -67,6 +71,10 @@ const skillGroups = [
       'Model Deployment',
       'Docker',
       'Kubernetes',
+      'Kubeflow Pipelines',
+      'CI/CD',
+      'vLLM',
+      'Hugging Face TGI',
       'Kubeflow',
       'Prometheus',
       'Linux',
@@ -76,7 +84,7 @@ const skillGroups = [
 ];
 
 const highlights = [
-  { value: '1 yr 11 mo', label: 'AI & software experience' },
+  { value: '2 years', label: 'Experience incl. internship' },
   { value: '<200 ms', label: 'RAG retrieval latency' },
   { value: '40–60%', label: 'latency reduction' },
 ];
@@ -111,7 +119,7 @@ function App() {
           <div id="top" className="grid items-end gap-12 lg:grid-cols-[1.35fr_0.65fr]">
             <div>
               <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">
-                AI Engineer · GenAI Engineer · Software Engineer
+                Generative AI Engineer · LLM Engineer · Agentic AI
               </p>
               <h1 className="max-w-4xl text-5xl font-black leading-[0.98] tracking-[-0.045em] text-white sm:text-6xl md:text-7xl">
                 <span className="mb-2 block text-3xl tracking-[-0.025em] text-slate-300 sm:text-4xl md:text-5xl">Ojjala</span>
@@ -119,10 +127,10 @@ function App() {
                 <span className="bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500 bg-clip-text text-transparent">Sharma</span>
               </h1>
               <p className="mt-7 max-w-3xl text-lg font-medium leading-relaxed text-slate-300 md:text-xl">
-                AI and Software Engineer with <strong className="text-white">1 year 11 months of experience</strong> building production-grade Generative AI applications, LLM systems, RAG pipelines, agentic workflows, and real-time voice bots.
+                Generative AI and Software Engineer with <strong className="text-white">2 years of experience, including internship</strong>, building production LLM applications, Retrieval-Augmented Generation (RAG) pipelines, LangGraph agents, and real-time voice AI systems.
               </p>
               <p className="mt-4 max-w-3xl leading-relaxed text-slate-400">
-                Focused on low-latency LLM inference, semantic search, model fine-tuning with LoRA and QLoRA, vector databases, and scalable AI deployment on AWS GPU infrastructure.
+                I turn GenAI prototypes into production services: multi-tenant orchestration, ColBERT + Milvus retrieval, Redis semantic caching, Python APIs, model evaluation, and scalable AWS / Kubernetes deployments. Experienced with Llama fine-tuning (LoRA / QLoRA) and optimized inference using vLLM and TGI.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
@@ -175,7 +183,7 @@ function App() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <SectionTitle eyebrow="Production experience">Engineering AI that performs</SectionTitle>
             <p className="mb-9 w-fit rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-sm font-bold text-cyan-300">
-              Total experience: 1 yr 11 months
+              Total experience: 2 years (including internship)
             </p>
           </div>
 
@@ -190,11 +198,12 @@ function App() {
                 <span className="w-fit rounded-full border border-slate-700 bg-slate-900 px-3 py-1 font-mono text-sm text-cyan-300">Aug 2025 – Present</span>
               </div>
               <ul className="space-y-4 text-slate-300">
-                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Engineered production-grade <strong className="text-white">LLM conversational agents</strong> with LangGraph, multi-agent orchestration, tool calling, and contextual memory.</span></li>
+                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Built <strong className="text-white">multi-tenant, production LLM agents</strong> with Python, LangGraph, tool calling, contextual memory, and a visual flow builder mapped to agent execution nodes.</span></li>
                 <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Built high-performance <strong className="text-white">Retrieval-Augmented Generation (RAG)</strong> pipelines using ColBERT and Milvus, achieving sub-200 ms retrieval latency.</span></li>
-                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Implemented smart semantic caching with vector similarity search, reducing response latency by <strong className="text-white">40–60%</strong>.</span></li>
+                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Designed <strong className="text-white">Redis-backed semantic caching</strong> with LLM-driven cache selection, TTL prediction, and eviction, reducing application latency by <strong className="text-white">40–60%</strong>.</span></li>
                 <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Fine-tuned Llama-based models with LoRA, QLoRA, and PEFT; applied AWQ quantization to optimize memory use and LLM inference.</span></li>
-                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Deployed and optimized AI models on AWS EC2 GPU instances (g4dn and g5) using containerized, scalable inference services.</span></li>
+                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Served Llama-family models with <strong className="text-white">vLLM / TGI</strong> on AWS EC2 GPU instances (g4dn and g5); automated dataset generation, model evaluation and deployment with Kubeflow Pipelines.</span></li>
+                <li className="flex gap-3 leading-relaxed"><span className="mt-1 text-cyan-400">◆</span><span>Migrated synchronous SQLAlchemy database operations to async execution, improving API latency by approximately <strong className="text-white">30%</strong>; integrated STT, TTS and SIP for streaming voice AI.</span></li>
               </ul>
             </article>
 
@@ -221,9 +230,9 @@ function App() {
             <article className="group rounded-2xl border border-slate-800 bg-slate-900/65 p-7 transition-all hover:-translate-y-1 hover:border-cyan-400/50 hover:shadow-[0_18px_60px_rgba(6,182,212,0.09)]">
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">Generative AI · RAG</p>
               <h3 className="text-2xl font-bold text-white transition-colors group-hover:text-cyan-300">Enterprise Q&amp;A Assistant</h3>
-              <p className="my-5 leading-relaxed text-slate-400">LLM-powered document intelligence system supporting file ingestion, vector embeddings, semantic retrieval, and natural-language answers grounded in enterprise knowledge.</p>
+              <p className="my-5 leading-relaxed text-slate-400">Built a document question-answering application with file upload, text processing, embeddings, FAISS similarity retrieval, and context-based natural-language answers. Demonstrates an end-to-end RAG workflow from ingestion to user-facing Gradio UI.</p>
               <div className="flex flex-wrap gap-2">
-                {['TensorFlow', 'LlamaIndex', 'FAISS', 'Gradio', 'Vector Search'].map((tech) => (
+                {['Python', 'LlamaIndex', 'FAISS', 'Transformers', 'Gradio', 'RAG'].map((tech) => (
                   <span key={tech} className="rounded bg-cyan-400/10 px-2.5 py-1 font-mono text-xs text-cyan-300">{tech}</span>
                 ))}
               </div>
@@ -232,9 +241,9 @@ function App() {
             <article className="group rounded-2xl border border-slate-800 bg-slate-900/65 p-7 transition-all hover:-translate-y-1 hover:border-blue-400/50 hover:shadow-[0_18px_60px_rgba(59,130,246,0.09)]">
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-blue-400">Computer Vision · MLOps</p>
               <h3 className="text-2xl font-bold text-white transition-colors group-hover:text-blue-300">Facial Emotion Emoji Predictor</h3>
-              <p className="my-5 leading-relaxed text-slate-400">CNN-based computer vision application that predicts emojis from facial expressions, served through a Flask API and containerized for Kubernetes deployment.</p>
+              <p className="my-5 leading-relaxed text-slate-400">Developed a CNN-based facial-expression classifier that predicts emoji labels, exposed predictions through a Flask REST API, and packaged the application with Docker for Kubernetes deployment.</p>
               <div className="flex flex-wrap gap-2">
-                {['CNN', 'Flask', 'Docker', 'Kubernetes'].map((tech) => (
+                {['TensorFlow', 'CNN', 'Flask', 'Docker', 'Kubernetes'].map((tech) => (
                   <span key={tech} className="rounded bg-blue-400/10 px-2.5 py-1 font-mono text-xs text-blue-300">{tech}</span>
                 ))}
               </div>
@@ -268,7 +277,7 @@ function App() {
 
         <footer className="flex flex-col items-center justify-between gap-3 border-t border-slate-800/80 py-8 text-sm text-slate-500 sm:flex-row">
           <p>© {new Date().getFullYear()} Ojjala Sowmyanath Sharma</p>
-          <p>AI Engineer · GenAI Engineer · Software Engineer</p>
+          <p>Generative AI Engineer · LLM Engineer · Python</p>
         </footer>
       </main>
     </div>
